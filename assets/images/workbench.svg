@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" fill="none">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#71816d" opacity=".28"/></pattern><linearGradient id="g" x1="90" y1="50" x2="530" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#344233"/><stop offset="1" stop-color="#1b241d"/></linearGradient></defs>
+<rect width="640" height="560" rx="30" fill="#1c251e"/><rect width="640" height="560" rx="30" fill="url(#grid)"/>
+<circle cx="341" cy="267" r="201" stroke="#71816d" stroke-dasharray="5 9" opacity=".32"/>
+<path d="M118 171H73v247h117m344-177h34V98H421" stroke="#a5c28b" stroke-width="2" opacity=".5"/>
+<circle cx="73" cy="171" r="5" fill="#c8f7a1"/><circle cx="568" cy="241" r="5" fill="#c8f7a1"/>
+<rect x="116" y="67" width="391" height="276" rx="14" fill="url(#g)" stroke="#64705e"/><path d="M116 105h391" stroke="#64705e"/><circle cx="138" cy="87" r="4" fill="#b6c8ac"/><circle cx="154" cy="87" r="4" fill="#71816d"/><circle cx="170" cy="87" r="4" fill="#71816d"/>
+<text x="334" y="92" fill="#a0b198" font-family="monospace" font-size="12">portfolio / workspace</text>
+<rect x="142" y="135" width="105" height="11" rx="4" fill="#c8f7a1"/><rect x="142" y="160" width="223" height="7" rx="3" fill="#82937a"/><rect x="142" y="176" width="180" height="7" rx="3" fill="#687b61"/>
+<rect x="142" y="212" width="99" height="98" rx="8" fill="#3b4c35"/><rect x="255" y="212" width="99" height="98" rx="8" fill="#2b3d34"/><rect x="368" y="212" width="112" height="98" rx="8" fill="#33403c"/>
+<path d="m177 243-14 14 14 14m28-28 14 14-14 14m-9-34-10 40" stroke="#c8f7a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="304" cy="254" r="16" stroke="#b7ceb6" stroke-width="2"/><path d="M287 280h34m-17-10v10m-6-26h12m-6-6v12" stroke="#b7ceb6" stroke-width="2"/>
+<path d="M395 268h58m-29-25v25m-28 0v14m57-14v14" stroke="#a6c3b7" stroke-width="2"/><rect x="416" y="236" width="16" height="14" rx="3" fill="#a6c3b7"/><rect x="388" y="280" width="16" height="14" rx="3" fill="#a6c3b7"/><rect x="445" y="280" width="16" height="14" rx="3" fill="#a6c3b7"/>
+<rect x="205" y="327" width="353" height="164" rx="12" fill="#111813" stroke="#64705e"/><path d="M205 363h353" stroke="#46503f"/><text x="225" y="350" fill="#a0b198" font-family="monospace" font-size="12">the process</text><text x="225" y="394" fill="#c8f7a1" font-family="monospace" font-size="15">const idea = curiosity;</text><text x="225" y="421" fill="#c1cbbb" font-family="monospace" font-size="15">build(idea);</text><text x="225" y="448" fill="#82937a" font-family="monospace" font-size="15">// learn. improve. repeat.</text><rect x="225" y="463" width="8" height="12" fill="#c8f7a1"/>
+<rect x="67" y="348" width="109" height="105" rx="12" fill="#c8f7a1" transform="rotate(-8 67 348)"/><path d="m100 379 12 12 24-26" stroke="#273724" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="93" y="419" fill="#273724" font-family="monospace" font-size="14" transform="rotate(-8 93 419)">keep going.</text>
+<path d="M477 150h47m-24-24v48" stroke="#c8f7a1" stroke-width="2"/><circle cx="503" cy="151" r="28" stroke="#71816d"/>
+</svg>

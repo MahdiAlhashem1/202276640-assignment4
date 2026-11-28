@@ -1,0 +1,12 @@
+{
+  "name": "202276640-mahdialhashem-assignment4",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Accessible personal portfolio and interactive subnetting lab",
+  "scripts": {
+    "test": "node --test tests/core.test.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
