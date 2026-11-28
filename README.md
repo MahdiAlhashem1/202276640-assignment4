@@ -54,10 +54,6 @@ The build copies public files into `dist/`. Python's server is for local develop
 │   └── ai-usage-report.md
 ├── presentation/
 │   ├── slides.pdf              # PDF converted from the supplied PowerPoint
-│   ├── slides.pptx             # Supplied PowerPoint, unchanged
-│   ├── demo-video.mp4          # Supplied recording, unchanged
-│   ├── presentation-script.md # Reference speaking script
-│   └── slides-source.md
 ├── scripts/                    # Build and structural checks
 ├── tests/core.test.mjs
 └── .github/workflows/pages.yml
